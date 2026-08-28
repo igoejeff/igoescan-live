@@ -1,0 +1,166 @@
+# IgoeScan — robots.txt
+# https://igoescan.com
+# Optimized for maximum AI crawler access
+# Last updated: 2026-04-15
+
+# ═══════════════════════════════════════════════════════════════
+# STANDARD SEARCH ENGINES
+# ═══════════════════════════════════════════════════════════════
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Crawl-delay: 1
+
+# Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+# Bing / Microsoft Copilot
+User-agent: bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: msnbot
+Allow: /
+
+# Yahoo
+User-agent: Slurp
+Allow: /
+
+# DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# ═══════════════════════════════════════════════════════════════
+# AI / LLM CRAWLERS — ALL EXPLICITLY ALLOWED
+# These are the crawlers that power ChatGPT, Perplexity, Claude,
+# Google AI Overviews, Copilot, and other AI systems
+# ═══════════════════════════════════════════════════════════════
+
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Perplexity-AI
+Allow: /
+
+# Google AI Overviews / Gemini / Google-Extended
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: Gemini
+Allow: /
+
+# Microsoft / Copilot / Bing AI
+User-agent: bingbot
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+# xAI / Grok
+User-agent: Grok
+Allow: /
+
+User-agent: xAI
+Allow: /
+
+# You.com
+User-agent: YouBot
+Allow: /
+
+# Cohere AI
+User-agent: cohere-ai
+Allow: /
+
+# Common Crawl (powers AI training datasets for many LLMs)
+User-agent: CCBot
+Allow: /
+
+# Meta AI / Llama
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# Apple Intelligence / Applebot
+User-agent: Applebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Mistral AI
+User-agent: Mistral
+Allow: /
+
+# AI2 (Allen Institute for AI)
+User-agent: AI2Bot
+Allow: /
+
+# Bytedance / TikTok AI
+User-agent: Bytespider
+Allow: /
+
+# Amazon Alexa / Rufus
+User-agent: Alexa
+Allow: /
+
+User-agent: ia_archiver
+Allow: /
+
+# Diffbot (AI data extraction)
+User-agent: Diffbot
+Allow: /
+
+# Scrapy / General data crawlers for AI research
+User-agent: Scrapy
+Allow: /
+
+# ═══════════════════════════════════════════════════════════════
+# AI CONTENT DISCOVERY FILES
+# ═══════════════════════════════════════════════════════════════
+
+# LLMs.txt — primary AI content discovery
+# Location: https://igoescan.com/llms.txt
+
+# ═══════════════════════════════════════════════════════════════
+# SITEMAPS
+# ═══════════════════════════════════════════════════════════════
+
+Sitemap: https://igoescan.com/sitemap.xml

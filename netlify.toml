@@ -1,0 +1,100 @@
+# ============================================================
+# NETLIFY CONFIGURATION — IgoeScan / Conscious Health Connections
+# https://igoescan.com
+# ============================================================
+
+[build]
+  publish = "."
+  command = ""
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# --- HTTP Security Headers (all pages) ---
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options           = "SAMEORIGIN"
+    X-XSS-Protection          = "1; mode=block"
+    X-Content-Type-Options    = "nosniff"
+    Referrer-Policy           = "strict-origin-when-cross-origin"
+    Permissions-Policy        = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    # Allow all AI crawlers (no CSP blocking crawlers)
+    Content-Security-Policy   = "default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval'; img-src * data: blob:; connect-src *;"
+
+# --- HTML pages: always fresh ---
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# --- AI crawler discovery files: always fresh ---
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Cache-Control   = "public, max-age=3600"
+    Content-Type    = "text/plain; charset=utf-8"
+
+[[headers]]
+  for = "/robots.txt"
+  [headers.values]
+    Cache-Control   = "public, max-age=3600"
+    Content-Type    = "text/plain; charset=utf-8"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Cache-Control   = "public, max-age=3600"
+    Content-Type    = "application/xml; charset=utf-8"
+
+# --- CSS: long cache (content-addressed) ---
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# --- JS: long cache (content-addressed) ---
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# --- Images: medium-term cache ---
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+# --- Domain redirects: www → non-www, old domain → new ---
+[[redirects]]
+  from   = "https://www.igoescan.com/*"
+  to     = "https://igoescan.com/:splat"
+  status = 301
+  force  = true
+
+[[redirects]]
+  from   = "https://chealthconnections.com/*"
+  to     = "https://igoescan.com/:splat"
+  status = 301
+  force  = true
+
+[[redirects]]
+  from   = "https://www.chealthconnections.com/*"
+  to     = "https://igoescan.com/:splat"
+  status = 301
+  force  = true
+
+# --- Scan API (must precede the SPA fallback) ---
+[[redirects]]
+  from   = "/api/scan"
+  to     = "/.netlify/functions/scan"
+  status = 200
+  force  = true
+
+# --- SPA fallback for anchored sections ---
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200

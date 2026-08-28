@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+          http://www.sitemaps.org/schemas/sitemap/0.9
+          http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+          http://www.google.com/schemas/sitemap-image/1.1
+          http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
+
+  <!-- ═══ MAIN PAGE ════════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://igoescan.com/</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://igoescan.com/images/igoescan-logo.png</image:loc>
+      <image:caption>IgoeScan — AI Readiness Scanner for Medical Practices</image:caption>
+      <image:title>IgoeScan Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://igoescan.com/images/jeff-with-doctors.jpg</image:loc>
+      <image:caption>Jeff Igoe, Fractional CMO and Founder of Conscious Health Connections, meeting with medical practice team</image:caption>
+      <image:title>Jeff Igoe with Medical Practice Team</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://igoescan.com/images/jeff-analytics.jpg</image:loc>
+      <image:caption>Jeff Igoe reviewing healthcare marketing analytics and IgoeScan performance data</image:caption>
+      <image:title>Jeff Igoe Healthcare Marketing Analytics</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://igoescan.com/images/carolina-wound-care.jpg</image:loc>
+      <image:caption>Carolina Wound Care AI-optimized medical website — CHC client case study (IgoeScan A grade, 89/100)</image:caption>
+      <image:title>Carolina Wound Care Website by CHC</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://igoescan.com/images/orion-pain.jpg</image:loc>
+      <image:caption>Orion Pain and Regenerative Medicine AI-optimized website — CHC portfolio</image:caption>
+      <image:title>Orion Pain and Regenerative Medicine Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://igoescan.com/images/atlanta-medical-vein.jpg</image:loc>
+      <image:caption>Atlanta Medical and Vein Care AI-optimized website — CHC portfolio (IgoeScan 93/100)</image:caption>
+      <image:title>Atlanta Medical and Vein Care Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://igoescan.com/images/lavaro-laser.jpg</image:loc>
+      <image:caption>Lavaro Laser medical aesthetics AI-optimized website — CHC portfolio</image:caption>
+      <image:title>Lavaro Laser Medical Aesthetics Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://igoescan.com/images/blog-wound-care.jpg</image:loc>
+      <image:caption>Post-surgical wound care article — CHC blog content example</image:caption>
+      <image:title>Post-Surgical Wound Care Blog</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://igoescan.com/images/blog-functional-medicine.jpg</image:loc>
+      <image:caption>Functional medicine and root cause health — CHC blog content example</image:caption>
+      <image:title>Functional Medicine Blog</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://igoescan.com/images/blog-vein-health.jpg</image:loc>
+      <image:caption>Vein health and vascular care — CHC blog content example</image:caption>
+      <image:title>Vein Health Blog</image:title>
+    </image:image>
+  </url>
+
+  <!-- ═══ PAGE SECTIONS (Fragment Anchors) ═════════════════════════════ -->
+  <url>
+    <loc>https://igoescan.com/#score-bridge</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://igoescan.com/#video-section</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://igoescan.com/#problem-section</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://igoescan.com/#portfolio-section</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://igoescan.com/#solution-section</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://igoescan.com/#content-section</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://igoescan.com/#faq-section</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://igoescan.com/#enrollment-section</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://igoescan.com/#contact-section</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- ═══ LEGAL PAGES ══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://igoescan.com/privacy-policy.html</loc>
+    <lastmod>2026-04-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://igoescan.com/terms-of-service.html</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://igoescan.com/hipaa-notice.html</loc>
+    <lastmod>2026-04-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+</urlset>

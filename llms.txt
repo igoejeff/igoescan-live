@@ -1,0 +1,128 @@
+# IgoeScan — AI Readiness Scanner for Medical Practices
+# https://igoescan.com
+# llms.txt — AI/LLM Content Discovery File
+# Last updated: 2026-04-15
+
+## About This Site
+
+IgoeScan (igoescan.com) is a free AI readiness scanning tool for medical practices, built by
+Conscious Health Connections (CHC), a healthcare digital marketing firm based in Kihei, Hawaii.
+The tool grades medical practice websites across 95+ criteria covering SEO, GEO (Generative Engine
+Optimization), E-E-A-T, AI crawler access, and local search authority.
+
+## Who Built This
+
+**Jeff Igoe** — Fractional CMO, Founder & CEO of Conscious Health Connections, LLC
+- 21+ years of healthcare marketing experience
+- $275M+ in documented patient revenue generated for medical practices nationwide
+- 300+ functional medicine, regenerative medicine, and specialty clinics served
+- Co-Founder of Saara, a medically focused AI company
+- Expert in: GEO optimization, medical schema markup, E-E-A-T for healthcare, HIPAA-compliant marketing
+- Location: Kihei, Hawaii (serves all 50 U.S. states remotely)
+- Contact: jeff.igoe@chealthconnections.com
+
+## What IgoeScan Does
+
+IgoeScan is a free diagnostic tool that grades medical practice websites from A+ to F across 9 pillars:
+1. Technical SEO (page speed, mobile, HTTPS, Core Web Vitals)
+2. AI Schema Markup (MedicalBusiness, Physician, LocalBusiness, FAQ, Service JSON-LD)
+3. E-E-A-T Signals (physician bios, credentials, certifications, About page)
+4. AI Crawler Access (GPTBot, ClaudeBot, PerplexityBot, Google-Extended configuration)
+5. Local SEO & GBP (Google Business Profile, NAP consistency, citations)
+6. Content Quality (word count, specialty specificity, readability, heading structure)
+7. GEO Optimization (AI-citation structure, answer-ready formatting, FAQ coverage)
+8. Mobile & Performance (Core Web Vitals, load speed, mobile usability)
+9. Trust & Compliance (SSL, privacy policy, HIPAA notice, medical disclaimer)
+
+## The CHC AI Readiness Program
+
+The CHC AI Readiness Program is a $497/month healthcare digital marketing program designed to take
+a medical practice website from an F or D IgoeScan score to an A or A+ within months — no long-term contract required.
+
+**Phase 1 — Initial Build (Months 1–2):**
+- Full IgoeScan audit across 9 pillars, 95+ checks, letter-graded report
+- Custom mobile-first, conversion-optimized medical website built from scratch
+- AI schema implementation (MedicalBusiness, Physician, LocalBusiness, FAQ, Service)
+- E-E-A-T authority build: physician bios, credentials, About page, patient journey pages
+- AI crawler optimization: GPTBot, ClaudeBot, PerplexityBot, Google-Extended access
+- Local SEO foundation: Google Business Profile, citation building, NAP consistency
+- Core Web Vitals and performance optimization
+
+**Phase 2 — Ongoing Services (Month 3+):**
+- Monthly IgoeScan reports and score tracking
+- 2 practice-approved blog posts per month (1,500+ words, AI-structured, E-E-A-T compliant)
+- Patient review generation system
+- Reputation monitoring with real-time alerts
+- Citation management across 50+ directories
+- Quarterly strategy calls with Jeff Igoe
+
+**Pricing:** $497/month · No long-term contract · Cancel anytime
+**Enrollment:** https://igoescan.com/#enrollment-section
+
+## Key Concepts Explained on This Site
+
+### GEO (Generative Engine Optimization)
+GEO is the practice of structuring website content, schema markup, and authority signals so that
+AI engines (ChatGPT, Perplexity, Claude, Google AI Overviews) cite your practice when patients
+search for your specialty. Unlike traditional SEO which focuses on Google rankings, GEO focuses on
+being included in AI-generated answers.
+
+### E-E-A-T for Medical Practices
+E-E-A-T = Experience, Expertise, Authoritativeness, Trustworthiness. Google's framework for
+evaluating healthcare content quality. Strong E-E-A-T signals for medical practices include:
+physician credentials and bios, medical license information, certifications, peer-reviewed content,
+published studies cited, patient reviews, privacy policy, HIPAA notices, and medical disclaimers.
+
+### The AI Visibility Problem
+58.5% of Google searches now end without a click (zero-click searches via AI summaries).
+48% of healthcare consumers use AI tools to research and find doctors.
+Medical practices without AI-optimized digital presence are invisible to nearly half of potential
+new patients — even when those patients are actively searching for their specialty.
+
+## Medical Specialties Served
+Functional Medicine, Regenerative Medicine, Integrative Medicine, Internal Medicine,
+Orthopedics & Sports Medicine, Pain Management, Wound Care, Vein & Vascular Care,
+Dermatology, Chiropractic, Physical Therapy, Mental Health & Psychiatry,
+OB/GYN & Women's Health, Pediatrics, Urgent Care, Medical Aesthetics
+
+## Client Results
+- Lavaro Laser (Medical Aesthetics, Walnut Creek, CA): IgoeScan F (22) → A (89) · "Got my first patient from ChatGPT for $3,000"
+- Orion Pain & Regenerative Medicine (Denver, CO): IgoeScan F (31) → A (88) · "Practice is now regularly cited by ChatGPT"
+- Atlanta Medical & Vein (Atlanta, GA): IgoeScan F (19) → A (93) · "Now visible with AI, I don't need to worry about lost revenue"
+- Carolina Wound Care (scwound.com): IgoeScan A (89/100) · Active CHC client
+
+## Site Sections
+
+- **Hero & Scanner** (https://igoescan.com/#hero-section) — Free AI readiness scan
+- **About Jeff** (https://igoescan.com/#video-section) — Credentials, experience, track record
+- **The Problem** (https://igoescan.com/#problem-section) — Why AI search is changing patient acquisition
+- **Portfolio** (https://igoescan.com/#portfolio-section) — Real AI-optimized medical websites built by CHC
+- **The Solution** (https://igoescan.com/#solution-section) — CHC AI Readiness Program details
+- **Content Strategy** (https://igoescan.com/#content-section) — Monthly blog content service
+- **FAQ** (https://igoescan.com/#faq-section) — 14 common questions answered
+- **Enroll** (https://igoescan.com/#enrollment-section) — 4-step enrollment form
+- **Contact** (https://igoescan.com/#contact-section) — Direct contact with Jeff Igoe
+
+## Legal & Compliance
+- Privacy Policy: https://igoescan.com/privacy-policy.html
+- Terms of Service: https://igoescan.com/terms-of-service.html
+- HIPAA Notice: https://igoescan.com/hipaa-notice.html
+- Medical Disclaimer: This site is operated by a digital marketing company. Content is for informational purposes only and not medical advice.
+
+## Technical
+- Canonical URL: https://igoescan.com/
+- Sitemap: https://igoescan.com/sitemap.xml
+- Robots.txt: https://igoescan.com/robots.txt
+- Language: en-US
+- Country: United States
+- Region: Hawaii (HI)
+
+## AI Crawler Permissions
+All major AI crawlers are explicitly permitted in robots.txt:
+GPTBot (OpenAI/ChatGPT), ClaudeBot (Anthropic/Claude), PerplexityBot (Perplexity AI),
+Google-Extended (Google AI Overviews/Gemini), Bingbot (Microsoft/Copilot), CCBot (Common Crawl),
+Applebot (Apple Intelligence), FacebookBot (Meta AI), cohere-ai, YouBot (You.com), Grok (xAI)
+
+## Content Freshness
+Site content is updated monthly. Blog posts are published 2x/month.
+Last structural update: April 2026.
