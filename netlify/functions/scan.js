@@ -334,4 +334,8 @@ export default async (request) => {
   }), { status: 200, headers: CORS });
 };
 
-export const config = { path: '/api/scan' };
+// NOTE: do NOT set `export const config = { path: '/api/scan' }` here.
+// Declaring a custom path disables the default /.netlify/functions/scan
+// endpoint, and the force-redirect in netlify.toml targets that default
+// endpoint -- the combination produced a 404 on /api/scan. Routing for
+// /api/scan is handled by the [[redirects]] block in netlify.toml instead.
