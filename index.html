@@ -3052,6 +3052,34 @@ jeff.igoe@chealthconnections.com</p>
       </div>
 
     </div><!-- /form-card -->
+
+    <!-- ─── NETLIFY FORMS DETECTION STUB ───────────────────────────
+         The 4-step enrollment above is a JS wizard, not a <form>, so
+         Netlify's build-time parser cannot see its fields. This hidden
+         static form registers the "enrollment" form and its field names.
+         js/main.js POSTs to it. Do not delete: without this, enrollment
+         submissions are silently dropped (the Bridget Decker bug).
+    ───────────────────────────────────────────────────────────── -->
+    <form name="enrollment" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="enrollment" />
+      <input type="text"     name="bot-field" />
+      <input type="text"     name="stage" />
+      <input type="text"     name="first_name" />
+      <input type="text"     name="last_name" />
+      <input type="text"     name="practice_name" />
+      <input type="email"    name="email" />
+      <input type="tel"      name="phone" />
+      <input type="text"     name="specialty" />
+      <input type="url"      name="website" />
+      <input type="text"     name="location" />
+      <textarea name="goals"></textarea>
+      <input type="text"     name="signature" />
+      <input type="text"     name="agreed_read" />
+      <input type="text"     name="agreed_authorize" />
+      <input type="text"     name="agreed_terms" />
+      <input type="text"     name="enrolled_at" />
+      <input type="text"     name="source" />
+    </form>
   </div>
 </section>
 

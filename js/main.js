@@ -490,71 +490,63 @@ function populateConfirmation() {
 }
 
 /* ── FORM SUBMISSION ────────────────────────────────────────── */
-async function submitFormData() {
-  const data = {
-    first_name:    document.getElementById('f-first-name')?.value || '',
-    last_name:     document.getElementById('f-last-name')?.value  || '',
-    practice_name: document.getElementById('f-practice-name')?.value || '',
-    email:         document.getElementById('f-email')?.value || '',
-    phone:         document.getElementById('f-phone')?.value || '',
-    specialty:     document.getElementById('f-specialty')?.value || '',
-    website:       document.getElementById('f-website')?.value || '',
-    location:      document.getElementById('f-location')?.value || '',
-    goals:         document.getElementById('f-goals')?.value || '',
-    signature:     document.getElementById('f-signature')?.value || '',
-    enrolled_at:   new Date().toISOString(),
-    source:        window.location.href,
+/*  Posts to Netlify Forms. The matching hidden <form name="enrollment">
+    lives at the bottom of the enrollment section in index.html — Netlify's
+    build-time parser needs it to register the form and its fields.
+    Netlify emails jeff.igoe@chealthconnections.com on each submission
+    (Project configuration → Notifications → Form submission notifications).
+    Guard against duplicates: one send per stage.                          */
+
+const _sentStages = new Set();
+
+function collectEnrollmentData(stage) {
+  const val = id => (document.getElementById(id)?.value || '').trim();
+  const chk = id => (document.getElementById(id)?.checked ? 'yes' : 'no');
+  return {
+    'form-name':      'enrollment',
+    stage:            stage,
+    first_name:       val('f-first-name'),
+    last_name:        val('f-last-name'),
+    practice_name:    val('f-practice-name'),
+    email:            val('f-email'),
+    phone:            val('f-phone'),
+    specialty:        val('f-specialty'),
+    website:          val('f-website'),
+    location:         val('f-location'),
+    goals:            val('f-goals'),
+    signature:        val('f-signature'),
+    agreed_read:      chk('chk-read'),
+    agreed_authorize: chk('chk-authorize'),
+    agreed_terms:     chk('chk-agree'),
+    enrolled_at:      new Date().toISOString(),
+    source:           window.location.href,
   };
-
-  // ╔═══ SEND VIA FORMSPREE ═════════════════════════════════════
-  // Uncomment and configure to enable:
-  /*
-  try {
-    const res = await fetch(FORMSPREE_ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({
-        ...data,
-        _subject: `New CHC Enrollment: ${data.practice_name}`,
-        _replyto: data.email,
-      })
-    });
-    if (!res.ok) console.error('Formspree error:', await res.text());
-  } catch (err) {
-    console.error('Submission error:', err);
-  }
-  */
-  // ═══════════════════════════════════════════════════════════╝
-
-  // ╔═══ SEND VIA EMAILJS ══════════════════════════════════════
-  // Uncomment and configure to enable:
-  /*
-  try {
-    // Make sure to load EmailJS SDK in <head>:
-    // <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    // <script>emailjs.init(EMAILJS_CONFIG.publicKey);</script>
-    
-    await emailjs.send(EMAILJS_CONFIG.serviceId, EMAILJS_CONFIG.templateId, {
-      to_email:      'jeff.igoe@chealthconnections.com',
-      from_name:     `${data.first_name} ${data.last_name}`,
-      from_email:    data.email,
-      practice_name: data.practice_name,
-      specialty:     data.specialty,
-      phone:         data.phone,
-      location:      data.location,
-      website:       data.website,
-      goals:         data.goals,
-      signature:     data.signature,
-      enrolled_at:   data.enrolled_at,
-    });
-  } catch (err) {
-    console.error('EmailJS error:', err);
-  }
-  */
-  // ═══════════════════════════════════════════════════════════╝
-
-  console.log('[CHC] Enrollment data:', data);
 }
+
+async function submitFormData(stage) {
+  stage = stage || 'agreement_signed';
+  if (_sentStages.has(stage)) return true;
+
+  const data = collectEnrollmentData(stage);
+
+  try {
+    const res = await fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(data).toString(),
+    });
+    if (res.ok) {
+      _sentStages.add(stage);
+      return true;
+    }
+    console.error('[IgoeScan] Enrollment submit failed:', res.status, await res.text());
+  } catch (err) {
+    console.error('[IgoeScan] Enrollment submit error:', err);
+  }
+  return false;
+}
+
+window.submitFormData = submitFormData;
 
 /* ── STRIPE CLICK HANDLER ───────────────────────────────────── */
 window.handleStripeClick = function(e) {
@@ -593,6 +585,11 @@ window.handleStripeClick = function(e) {
   } catch(err) {
     // If URL parsing fails just let Stripe open normally
   }
+
+  // Record that they actually went through to checkout. Also acts as a
+  // retry: if the step-2 submission failed, this one still reaches Jeff.
+  submitFormData('checkout_opened');
+  if (!_sentStages.has('agreement_signed')) submitFormData('agreement_signed');
 
   // Advance to confirmation after short delay (Stripe opens in new tab)
   setTimeout(() => goToStep(4), 1800);
